@@ -467,3 +467,7 @@ button{font:inherit;color:inherit}
   .qna-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 .qna-compose:hover{transform:none;box-shadow:var(--shadow)}
+
+/* jump targets should not hide under the sticky header */
+#qna{scroll-margin-top:112px}
+@media (min-width:860px){#qna{scroll-margin-top:84px}}
