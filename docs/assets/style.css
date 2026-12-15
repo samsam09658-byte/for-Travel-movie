@@ -136,7 +136,7 @@ button{font:inherit;color:inherit}
 .btn.full{width:100%;margin-top:14px}
 
 .hero-art{position:relative;display:flex;justify-content:center;order:-1}
-.hero-art img{width:min(74vw,340px);filter:drop-shadow(0 24px 34px rgba(180,120,95,.22));animation:float 7s ease-in-out infinite}
+.hero-art img{width:min(78vw,360px);filter:drop-shadow(0 24px 34px rgba(180,120,95,.22));animation:float 7s ease-in-out infinite}
 .hero-blob{
   position:absolute;inset:8% 12% 4%;border-radius:50%;
   background:radial-gradient(circle at 40% 35%,#fff4ea,#ffe2d1 70%);
@@ -168,7 +168,7 @@ button{font:inherit;color:inherit}
 .badge.coral{background:var(--coral);color:#fff}
 .dim{font-size:11.5px;color:var(--ink-dim);font-weight:600}
 .card h3{font-size:clamp(16.5px,4.2vw,19px);margin-bottom:8px;letter-spacing:-.03em}
-.card p{color:var(--ink-soft);font-size:14.2px}
+.card :where(p){color:var(--ink-soft);font-size:14.2px}
 
 /* live */
 .live-grid{display:grid;gap:14px}
@@ -177,7 +177,7 @@ button{font:inherit;color:inherit}
 .wx-emoji{font-size:clamp(40px,10vw,56px);line-height:1}
 .wx-temp{font-size:clamp(38px,9vw,54px);font-weight:900;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
 .wx-temp small{font-size:18px;font-weight:700;color:var(--ink-dim);margin-left:2px}
-.wx-desc{margin-top:6px;font-size:13.5px;color:var(--ink-soft);font-weight:600}
+.wx-desc{margin-top:6px;font-size:14px;color:var(--ink-soft);font-weight:600}
 .wx-line{margin-bottom:10px;font-size:13.5px;color:var(--ink-soft)}
 .wx-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:4px}
 .wx-day{
@@ -204,7 +204,7 @@ button{font:inherit;color:inherit}
 .mini-grid{display:grid;gap:14px;margin-top:14px}
 .mini{padding:clamp(16px,3.6vw,20px)}
 .mini h3{font-size:15.5px;display:flex;align-items:center;gap:6px;margin-bottom:6px}
-.mini p{font-size:13.8px}
+.mini :where(p){font-size:13.8px}
 
 /* event cards */
 .card-grid{display:grid;gap:14px}

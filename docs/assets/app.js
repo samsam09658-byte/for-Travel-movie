@@ -144,9 +144,9 @@
     $('fx-50kjpy').textContent = `${num(krw * 50000, 0)}원`;
 
     const t = data.time_last_update_utc ? new Date(data.time_last_update_utc) : new Date();
-    $('fx-updated').textContent =
-      `기준 ${t.toLocaleDateString('ko-KR', { month: 'numeric', day: 'numeric' })} ` +
-      `${t.toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' })} UTC`;
+    const md = `${String(t.getUTCMonth() + 1).padStart(2, '0')}/${String(t.getUTCDate()).padStart(2, '0')}`;
+    const hm = `${String(t.getUTCHours()).padStart(2, '0')}:${String(t.getUTCMinutes()).padStart(2, '0')}`;
+    $('fx-updated').textContent = `${md} ${hm} UTC 기준`;
   }
 
   async function loadFx() {
