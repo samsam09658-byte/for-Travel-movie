@@ -356,7 +356,6 @@ button{font:inherit;color:inherit}
   .live-grid{grid-template-columns:1.25fr .95fr;align-items:stretch}
   .card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .mini-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .flagship{grid-column:span 2}
   .pr-card{grid-template-columns:1.5fr .8fr;align-items:center}
   .btn.full{width:auto}
 }
