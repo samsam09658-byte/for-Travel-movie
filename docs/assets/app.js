@@ -120,14 +120,19 @@
     $('wx-updated').textContent = '연결 실패';
     $('wx-days').textContent = '';
     const btn = $('wx-retry');
-    if (btn) btn.addEventListener('click', loadWeather, { once: true });
+    if (btn) btn.addEventListener('click', () => loadWeather(0), { once: true });
   }
 
-  async function loadWeather() {
+  async function loadWeather(attempt = 0) {
     try {
       renderWeather(await getJSON(WEATHER_URL));
     } catch (e) {
-      weatherError();
+      /* one quiet retry: forecast APIs occasionally answer 429 on shared IPs */
+      if (attempt < 1) {
+        setTimeout(() => loadWeather(attempt + 1), 1800);
+      } else {
+        weatherError();
+      }
     }
   }
 
@@ -150,10 +155,11 @@
     $('fx-updated').textContent = `${md} ${hm} UTC 기준`;
   }
 
-  async function loadFx() {
+  async function loadFx(attempt = 0) {
     try {
       renderFx(await getJSON(FX_URL));
     } catch (e) {
+      if (attempt < 1) return setTimeout(() => loadFx(attempt + 1), 1800);
       $('fx-100').textContent = '---';
       $('fx-1').textContent = '환율을 불러오지 못했어요';
       $('fx-updated').textContent = '연결 실패';
