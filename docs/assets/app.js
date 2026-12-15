@@ -92,7 +92,8 @@
       li.innerHTML =
         `<span class="dw">${dw}</span>` +
         `<span class="di" aria-hidden="true">${wxInfo(daily.weather_code?.[i])[0]}</span>` +
-        `<span class="dt">${Math.round(max[i])}°<span>/${Math.round(min[i])}°</span></span>` +
+        `<span class="dt">${Math.round(max[i])}°</span>` +
+        `<span class="dn">${Math.round(min[i])}°</span>` +
         `<span class="dp">${rain[i] ?? 0}%</span>`;
       li.title = `${dw} ${wxInfo(daily.weather_code?.[i])[1]} · 최고 ${Math.round(max[i])}° / 최저 ${Math.round(min[i])}° · 강수 ${rain[i] ?? 0}%`;
       list.appendChild(li);
