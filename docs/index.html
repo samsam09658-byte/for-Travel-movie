@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>후쿠냥 FUKUNYAN · 후쿠오카 여행·쿠폰·숙소 가이드</title>
+<meta name="description" content="후쿠오카 현지인이 전하는 진짜 맛집·할인·숙소 가이드. 실시간 후쿠오카 날씨와 7일 예보, 엔화 환율, 12월 축제·팝업, 공식 쿠폰과 제휴 숙소·패스를 한 페이지에서.">
+<meta name="theme-color" content="#FFF8F1">
+<meta name="author" content="FUKUNYAN">
+<link rel="canonical" href="https://samsam09658-byte.github.io/for-Travel-movie/">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://api.open-meteo.com">
+<link rel="preconnect" href="https://open.er-api.com">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FUKUNYAN 후쿠냥">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="후쿠냥 FUKUNYAN · 후쿠오카 여행·쿠폰·숙소 가이드">
+<meta property="og:description" content="후쿠오카 현지인이 전하는 진짜 맛집·할인·숙소 가이드. 실시간 날씨·엔화 환율·12월 축제·제휴 혜택까지.">
+<meta property="og:url" content="https://samsam09658-byte.github.io/for-Travel-movie/">
+<meta property="og:image" content="https://samsam09658-byte.github.io/for-Travel-movie/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="후쿠냥 FUKUNYAN · 후쿠오카 여행·쿠폰·숙소 가이드">
+<meta name="twitter:description" content="현지인이 전하는 후쿠오카 맛집·할인·숙소 + 실시간 날씨·환율.">
+<meta name="twitter:image" content="https://samsam09658-byte.github.io/for-Travel-movie/assets/og.png">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "FUKUNYAN 후쿠냥",
+  "alternateName": "フクニャン",
+  "url": "https://samsam09658-byte.github.io/for-Travel-movie/",
+  "inLanguage": ["ko", "ja"],
+  "description": "후쿠오카 현지인이 전하는 진짜 맛집·할인·숙소 가이드",
+  "publisher": {
+    "@type": "Organization",
+    "name": "FUKUNYAN",
+    "email": "samsam0963@naver.com",
+    "sameAs": ["https://www.threads.com/@samsam096", "https://cafe.naver.com/japansaga"]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-main">
+    <a class="brand" href="#top" aria-label="후쿠냥 홈">
+      <img class="brand-mark" src="assets/fukunyan-icon.png" width="46" height="46" alt="후쿠냥 캐릭터">
+      <span class="brand-text">
+        <strong>FUKUNYAN</strong>
+        <em>후쿠오카 여행 가이드</em>
+      </span>
+    </a>
+    <div class="header-tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg>
+        <input id="search" type="search" placeholder="맛집·쿠폰·숙소 검색" aria-label="페이지 안에서 검색" autocomplete="off">
+      </label>
+      <a class="cafe-link" href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">
+        <span aria-hidden="true">☕</span> 네이버 카페
+      </a>
+    </div>
+  </div>
+  <div class="tabs-bar">
+    <div class="wrap tabs" role="tablist" aria-label="카테고리">
+      <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">전체</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="live">날씨·환율</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="season">축제·팝업</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="food">맛집·쿠폰</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="stay">숙소·패스</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="pr">제휴·PR</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" data-cat="all">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">FUKUOKA LOCAL GUIDE · 2026 WINTER</p>
+        <h1>후쿠오카, <span class="marker">후쿠냥</span>이<br>다녀온 것만 적었습니다</h1>
+        <p class="lead">현지인이 전하는 진짜 맛집·할인·숙소 가이드.<br>지금 후쿠오카 날씨와 엔화 환율부터 보세요.</p>
+        <div class="hero-live" aria-live="polite">
+          <span class="pill"><span aria-hidden="true">🌡️</span> 하카타 <b id="hero-temp">--</b>°</span>
+          <span class="pill"><span aria-hidden="true">💴</span> 100엔 = <b id="hero-fx">---</b>원</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#deals">쿠폰·제휴 혜택 보기</a>
+          <a class="btn ghost" href="#live">실시간 날씨·환율</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-blob" aria-hidden="true"></div>
+        <picture>
+          <source srcset="assets/fukunyan.webp" type="image/webp">
+          <img src="assets/fukunyan.png" width="760" height="760" alt="카메라를 든 후쿠냥 마스코트" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE -->
+  <section class="section" id="live">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">LIVE IN FUKUOKA</p>
+          <h2>지금 후쿠오카</h2>
+        </div>
+        <p class="section-note">날씨 Open-Meteo · 환율 open.er-api.com 자동 갱신</p>
+      </div>
+
+      <div class="live-grid">
+        <article class="card wx-card" data-cat="live">
+          <div class="card-top">
+            <span class="badge">실시간 날씨</span>
+            <span class="dim" id="wx-updated">불러오는 중…</span>
+          </div>
+          <div class="wx-now">
+            <span class="wx-emoji" id="wx-emoji" aria-hidden="true">⛅</span>
+            <div>
+              <p class="wx-temp"><span id="wx-temp">--</span><small>°C</small></p>
+              <p class="wx-desc" id="wx-desc">후쿠오카 · 하카타 기준</p>
+            </div>
+          </div>
+          <p class="wx-line" id="wx-line">7일 예보를 불러오고 있어요</p>
+          <ul class="wx-days" id="wx-days" aria-label="7일 예보"></ul>
+          <p class="src">출처 Open-Meteo · 무료 예보 API</p>
+        </article>
+
+        <article class="card fx-card" data-cat="live">
+          <div class="card-top">
+            <span class="badge">엔화 환율</span>
+            <span class="dim" id="fx-updated">불러오는 중…</span>
+          </div>
+          <p class="fx-main"><span id="fx-100">---</span><small>원 / 100엔</small></p>
+          <p class="fx-sub" id="fx-1">1엔 = — 원</p>
+          <dl class="fx-list">
+            <div><dt>1만 원</dt><dd id="fx-10k">— 엔</dd></div>
+            <div><dt>10만 원</dt><dd id="fx-100k">— 엔</dd></div>
+            <div><dt>5만 엔</dt><dd id="fx-50kjpy">— 원</dd></div>
+          </dl>
+          <p class="src">출처 open.er-api.com · 하루 1회 갱신되는 참고용 고시 환율</p>
+        </article>
+      </div>
+
+      <div class="mini-grid">
+        <article class="card mini" data-cat="live">
+          <h3><span aria-hidden="true">🧥</span> 12월 후쿠오카 복장</h3>
+          <p>낮에는 10~13도로 걷기 좋지만, 해가 지면 5도 안팎까지 떨어집니다. 코트나 패딩에 목도리 하나면 충분하고, 비가 오는 날은 체감이 확 떨어지니 방수 신발을 챙기세요.</p>
+        </article>
+        <article class="card mini" data-cat="live">
+          <h3><span aria-hidden="true">💱</span> 환전은 100엔 기준으로</h3>
+          <p>“100엔에 몇 원”으로 계산하면 현장에서 바로 비교됩니다. 공항보다 시내 ATM·카드 결제가 유리한 경우가 많고, 결제 전 앱에 표시되는 원화 금액을 한 번 더 확인하세요.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASON -->
+  <section class="section" id="season">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">DECEMBER IN FUKUOKA</p>
+          <h2>12월 축제·이벤트 · 핫정보</h2>
+        </div>
+        <p class="section-note">현장 사정으로 일정이 바뀔 수 있어요</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card event" data-cat="season">
+          <div class="event-visual cv-red"><span aria-hidden="true">🎄</span></div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge warm">~12/25</span>
+              <span class="dim">하카타역</span>
+            </div>
+            <h3>하카타역 크리스마스 마켓 2026</h3>
+            <p>JR하카타시티 앞 광장에 들어서는 독일식 마켓. 머그컵에 담긴 핫와인과 소시지, 트리 조명이 밤 10시까지 이어집니다. 역과 바로 붙어 있어 마지막 날 숙소로 들어가기 전 들르기 좋습니다.</p>
+            <ul class="ticks">
+              <li>역에서 도보 1분 · 비 오면 실내 통로 이용</li>
+              <li>주말 저녁은 대기가 길어 17시 이전이 여유</li>
+              <li>부스별 운영시간은 현장 안내 확인</li>
+            </ul>
+            <a class="link-more" href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">지도·후기는 네이버 카페에서 <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card event" data-cat="season">
+          <div class="event-visual cv-gold"><span aria-hidden="true">✨</span></div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge warm">~12/25</span>
+              <span class="dim">텐진</span>
+            </div>
+            <h3>텐진 중앙공원 빛의 숲 · 크리스마스 어드벤트</h3>
+            <p>공원 수목 전체가 조명으로 덮이는 텐진의 12월 풍경. 입구 아치를 지나면 사진 찍기 좋은 포토존이 이어지고, 옆으로는 텐진 지하상가 출구가 바로 연결됩니다.</p>
+            <ul class="ticks">
+              <li>점등은 해가 진 뒤 · 폐장 시간은 현장 안내</li>
+              <li>비 오는 날엔 지하상가 → 공원 짧은 동선으로</li>
+              <li>주변 카페는 21시 이후 닫는 곳이 많아요</li>
+            </ul>
+            <a class="link-more" href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">지도·후기는 네이버 카페에서 <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card event wide" data-cat="season">
+          <div class="event-visual cv-blue"><span aria-hidden="true">☔</span></div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">비 오는 날</span>
+              <span class="dim">텐진 지하상가</span>
+            </div>
+            <h3>텐진 지하상가 동·서 출구 동선 &amp; 브레이크타임 없는 맛집 4곳</h3>
+            <p>비가 오면 텐진 지하상가가 사실상 실내 도로가 됩니다. 동쪽 출구와 서쪽 출구를 기준으로 590m 구간을 한 줄로 정리했고, 15시처럼 애매한 시간에도 문을 열어 두는 현지 식당 4곳을 카페에 정리해 두었습니다.</p>
+            <ul class="ticks two">
+              <li>동쪽 출구: 백화점·약국·카페 밀집</li>
+              <li>서쪽 출구: 이자카야·라멘 골목</li>
+              <li>브레이크타임 없는 곳은 오픈런 없이 입장</li>
+              <li>우산은 지하상가 입구 우산꽂이에 두고 이동</li>
+            </ul>
+            <div class="card-links">
+              <a class="btn small primary" href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">카페에서 전체 보기</a>
+              <a class="btn small ghost" href="https://www.threads.com/@samsam096/post/Dg9CEMkHwKH" target="_blank" rel="noopener">스레드 요약</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEALS -->
+  <section class="section deals" id="deals">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">COUPONS &amp; PARTNERS</p>
+          <h2>공식 쿠폰 · 제휴 혜택</h2>
+        </div>
+        <p class="section-note">제휴 링크로 예약하면 후쿠냥이 수수료를 받아요</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card deal flagship" data-cat="stay">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">숙소</span>
+              <span class="dim">아고다</span>
+            </div>
+            <h3>🏨 아고다 후쿠오카 최저가 숙소</h3>
+            <p>하카타·텐진·나카스 기준으로 날짜별 최저가를 한 번에 비교. 취소 무료 조건을 먼저 필터에 걸어 두면 실패가 적습니다.</p>
+            <a class="btn primary full" href="https://3ha.in/r/886880" target="_blank" rel="noopener sponsored nofollow">최저가 숙소 검색하기</a>
+            <p class="fine">제휴 링크로 예약 시 수수료를 받을 수 있어요 · 예약 가격은 동일합니다</p>
+          </div>
+        </article>
+
+        <article class="card deal" data-cat="stay">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">숙소</span>
+              <span class="dim">한인민박</span>
+            </div>
+            <h3>🏠 후쿠오카 검증 한인민박 모아보기</h3>
+            <p>한국어로 소통되는 곳만 모았습니다. 위치·조식·체크인 방식이 서로 달라 5곳을 나눠 두었어요.</p>
+            <ul class="link-list">
+              <li><a href="https://3ha.in/r/925682" target="_blank" rel="noopener sponsored nofollow">고려민박</a></li>
+              <li><a href="https://3ha.in/r/925683" target="_blank" rel="noopener sponsored nofollow">야쿠인 테라스</a></li>
+              <li><a href="https://3ha.in/r/925685" target="_blank" rel="noopener sponsored nofollow">키즈나민박</a></li>
+              <li><a href="https://3ha.in/r/925686" target="_blank" rel="noopener sponsored nofollow">후쿠스토리</a></li>
+              <li><a href="https://3ha.in/r/925688" target="_blank" rel="noopener sponsored nofollow">후쿠오카의 정원 (여성전용)</a></li>
+            </ul>
+            <p class="fine">제휴 링크 · 예약 가격은 동일합니다</p>
+          </div>
+        </article>
+
+        <article class="card deal" data-cat="stay">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">교통</span>
+              <span class="dim">패스</span>
+            </div>
+            <h3>🚇 후쿠오카 지하철 무제한 패스</h3>
+            <p>하카타·텐진·공항을 하루에 여러 번 오갈 계획이면 개별 승차보다 단순해집니다. 공항에서 시내로 들어오는 날 바로 쓰세요.</p>
+            <a class="btn ghost full" href="https://3ha.in/r/886968" target="_blank" rel="noopener sponsored nofollow">패스 보기</a>
+            <p class="fine">제휴 링크</p>
+          </div>
+        </article>
+
+        <article class="card deal" data-cat="stay">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">투어</span>
+              <span class="dim">유후인·벳푸</span>
+            </div>
+            <h3>🚌 유후인 · 벳푸 일일 투어</h3>
+            <p>기차로 두 곳을 잇는 일정은 하루가 꽉 찹니다. 버스 투어로 온천 거리와 유후인 골목을 한 번에 도는 쪽이 편합니다.</p>
+            <a class="btn ghost full" href="https://3ha.in/r/886973" target="_blank" rel="noopener sponsored nofollow">투어 보기</a>
+            <p class="fine">제휴 링크</p>
+          </div>
+        </article>
+
+        <article class="card deal" data-cat="stay">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">통신</span>
+              <span class="dim">eSIM</span>
+            </div>
+            <h3>📱 일본 유심사 eSIM</h3>
+            <p>출국 전에 설치해 두면 후쿠오카 공항에 내려서 바로 지도·번역이 됩니다. 유심 교체가 필요 없어 기존 번호도 그대로.</p>
+            <a class="btn ghost full" href="https://3ha.in/r/886958" target="_blank" rel="noopener sponsored nofollow">eSIM 보기</a>
+            <p class="fine">제휴 링크</p>
+          </div>
+        </article>
+
+        <article class="card deal" data-cat="food">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">면세</span>
+              <span class="dim">돈키호테·드럭스토어</span>
+            </div>
+            <h3>🛍️ 면세 10% + 매장 쿠폰</h3>
+            <p>외국인 여권 제시로 소비세 10% 면세. 돈키호테는 공식 앱·매장 쿠폰을 함께 쓰면 결제 금액이 한 번 더 내려갑니다.</p>
+            <ul class="ticks">
+              <li>여권 필수 · 같은 점포·같은 날 합계 5,000엔(세전) 이상</li>
+              <li>면세액은 출국 때까지 포장 유지</li>
+              <li>상품별 면세 한도·조건은 매장 안내 기준</li>
+            </ul>
+            <a class="link-more" href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">돈키호테 쿠폰 사용법은 카페에서 <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card deal" data-cat="food">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">이동</span>
+              <span class="dim">택시</span>
+            </div>
+            <h3>🚕 우버로 택시 부르기</h3>
+            <p>후쿠오카에서는 우버 앱으로 일반 택시를 호출합니다. 짐이 많거나 비 오는 밤, 지하철 막차 이후에 유용합니다.</p>
+            <ul class="ticks">
+              <li>신규 가입 프로모션 코드는 앱 안 ‘프로모션’에서 확인</li>
+              <li>결제는 앱 카드 등록 후 자동 정산</li>
+              <li>호출 위치는 큰 건물 출입구로 지정하면 빨라요</li>
+            </ul>
+            <p class="fine">특정 할인 코드의 유효 여부는 앱에서 직접 확인하세요</p>
+          </div>
+        </article>
+
+        <article class="card deal" data-cat="food">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">맛집</span>
+              <span class="dim">카페 연계</span>
+            </div>
+            <h3>🍜 브레이크타임 없는 현지 맛집 4선</h3>
+            <p>15시에 도착해도 밥을 먹을 수 있는 곳만 골랐습니다. 라스트오더 시간까지 카페 글에 정리했습니다.</p>
+            <a class="btn ghost full" href="https://www.threads.com/@samsam096/post/Dg8uESDn11Y" target="_blank" rel="noopener">스레드에서 보기</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PR -->
+  <section class="section pr-section" id="pr">
+    <div class="wrap">
+      <div class="pr-card" data-cat="pr">
+        <div class="pr-jp">
+          <p class="eyebrow">FOR LOCAL BUSINESS</p>
+          <h2>日本の事業者様へ<span>韓国人観光客向けPR / 掲載お問い合わせ</span></h2>
+          <p class="pr-body">福岡の飲食店・カフェ・ドラッグストア・レンタカー店舗の皆様へ。韓国語圏の旅行者に届く紹介枠とクーポン提携をご用意しています。掲載内容・期間・料金はご相談のうえ決定します。</p>
+          <ul class="ticks">
+            <li>韓国語ページへの店舗紹介・写真掲載</li>
+            <li>クーポン・特典のご案内（店内POP用の韓国語文面も作成します）</li>
+            <li>후쿠오카 방문 한국 여행자 대상 SNS·카페 연계 홍보</li>
+          </ul>
+          <div class="pr-actions">
+            <a class="btn primary" href="mailto:samsam0963@naver.com?subject=%5BFUKUNYAN%5D%20%E6%8E%B2%E8%BC%89%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせ</a>
+            <a class="btn ghost" href="https://www.threads.com/@samsam096" target="_blank" rel="noopener">Threads @samsam096</a>
+          </div>
+          <p class="fine">메일 <a href="mailto:samsam0963@naver.com">samsam0963@naver.com</a> · 후쿠오카 식당·카페·드럭스토어·렌터카 매장의 한국어 소개·쿠폰 제휴 문의를 받습니다.</p>
+        </div>
+        <div class="pr-side">
+          <figure>
+            <img src="assets/fukunyan-icon.png" width="240" height="240" alt="후쿠냥 캐릭터" loading="lazy">
+            <figcaption>후쿠냥 · フクニャン</figcaption>
+          </figure>
+          <dl>
+            <div><dt>채널</dt><dd>네이버 카페 · 스레드 · X · LINE 스티커</dd></div>
+            <div><dt>언어</dt><dd>한국어 · 日本語</dd></div>
+            <div><dt>회신</dt><dd>영업일 1~2일</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINE BANNER -->
+  <section class="section support">
+    <div class="wrap">
+      <a class="line-banner" href="https://store.line.me/stickershop/author/6885441/ja" target="_blank" rel="noopener">
+        <span class="line-badge" aria-hidden="true">LINE</span>
+        <span class="line-text">
+          <strong>후쿠냥 LINE 스티커가 나왔어요</strong>
+          <em>여행 중 친구에게 한 장 보내 주세요 · 스티커숍에서 보기</em>
+        </span>
+        <span class="line-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="cafe-banner" href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">
+        <span class="cafe-badge" aria-hidden="true">N</span>
+        <span class="line-text">
+          <strong>네이버 카페 ‘일본 후쿠오카 맛집’</strong>
+          <em>매일 올라오는 현지 맛집·쿠폰·숙소 글과 지도</em>
+        </span>
+        <span class="line-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="assets/fukunyan-icon.png" width="56" height="56" alt="" loading="lazy">
+      <div>
+        <strong>FUKUNYAN · フクニャン</strong>
+        <p>후쿠오카 현지인이 전하는 진짜 맛집·할인·숙소 가이드</p>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="바로가기">
+      <a href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">네이버 카페</a>
+      <a href="https://www.threads.com/@samsam096" target="_blank" rel="noopener">스레드 @samsam096</a>
+      <a href="mailto:samsam0963@naver.com">samsam0963@naver.com</a>
+      <a href="https://store.line.me/stickershop/author/6885441/ja" target="_blank" rel="noopener">LINE 스티커</a>
+    </nav>
+  </div>
+  <div class="wrap footer-note">
+    <p><strong>제휴 고지</strong> 이 페이지의 일부 링크는 제휴(어필리에이트) 링크이며, 예약·구매 시 후쿠냥이 수수료를 받을 수 있습니다. 이용 가격은 동일합니다.</p>
+    <p>축제 일정·운영시간·면세 조건은 현장과 공식 안내를 기준으로 확인해 주세요. 날씨·환율은 참고용입니다.</p>
+    <p class="copy">© 2026 FUKUNYAN. 후쿠오카 여행 정보는 계속 업데이트됩니다.</p>
+  </div>
+</footer>
+
+<nav class="bottom-nav" aria-label="하단 메뉴">
+  <a href="#top" class="is-active">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5.5 9.5V20h13V9.5"></path></svg>
+    <span>홈</span>
+  </a>
+  <a href="#live">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 8.5a3.75 3.75 0 0 1 .3 7.5"></path></svg>
+    <span>날씨</span>
+  </a>
+  <a href="#deals">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6H9v12H5.5A2.5 2.5 0 0 1 3 15.5z"></path><path d="M15 6h3.5A2.5 2.5 0 0 1 21 8.5v7a2.5 2.5 0 0 1-2.5 2.5H15"></path><path d="M12 6v12"></path></svg>
+    <span>쿠폰</span>
+  </a>
+  <a href="#pr">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="m4 7 8 6 8-6"></path></svg>
+    <span>문의</span>
+  </a>
+</nav>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
