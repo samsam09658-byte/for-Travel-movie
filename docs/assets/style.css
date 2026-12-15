@@ -75,7 +75,7 @@ button{font:inherit;color:inherit}
 
 .header-tools{display:flex;align-items:center;gap:8px}
 .header-search{display:block;padding-top:2px}
-.search--mobile{display:inline-flex;width:100%;padding:8px 14px}
+.search.search--mobile{display:inline-flex;width:100%;padding:9px 14px}
 .search--mobile input{width:100%}
 .search{display:none;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;box-shadow:var(--shadow-sm)}
 .search svg{width:16px;height:16px;fill:none;stroke:var(--ink-dim);stroke-width:2;stroke-linecap:round;flex:0 0 auto}
