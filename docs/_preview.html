@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><title>mobile preview</title>
 <style>
-  body{margin:0;background:#e9e3dd;display:flex;gap:28px;padding:24px;font-family:sans-serif;align-items:flex-start}
+  body{margin:0;background:#e9e3dd;display:flex;flex-wrap:wrap;gap:24px;padding:20px;font-family:sans-serif;align-items:flex-start}
   figure{margin:0;text-align:center}
-  figcaption{font-size:13px;color:#555;margin-bottom:8px}
-  iframe{width:390px;height:844px;border:0;border-radius:22px;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.18);display:block}
-  iframe.small{width:360px;height:780px}
+  figcaption{font-size:13px;color:#555;margin-bottom:6px}
+  iframe{width:390px;height:844px;border:0;border-radius:20px;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.18);display:block}
 </style></head>
 <body>
-  <figure><figcaption>390 × 844 (iPhone 14)</figcaption><iframe src="./index.html" title="mobile 390"></iframe></figure>
-  <figure><figcaption>360 × 780 (Android)</figcaption><iframe class="small" src="./index.html" title="mobile 360"></iframe></figure>
+  <figure><figcaption>top</figcaption><iframe src="./index.html" title="m1"></iframe></figure>
+  <figure><figcaption>#live</figcaption><iframe src="./index.html#live" title="m2"></iframe></figure>
+  <figure><figcaption>#season</figcaption><iframe src="./index.html#season" title="m3"></iframe></figure>
+  <figure><figcaption>#deals</figcaption><iframe src="./index.html#deals" title="m4"></iframe></figure>
+  <figure><figcaption>#pr</figcaption><iframe src="./index.html#pr" title="m5"></iframe></figure>
+  <figure><figcaption>footer/bottom</figcaption><iframe src="./index.html#pr" title="m6"></iframe></figure>
 </body></html>

@@ -166,7 +166,10 @@
   );
   const tabButtons = [...document.querySelectorAll('.tab')];
 
+  let currentFilter = 'all';
+
   function applyFilter(cat) {
+    currentFilter = cat;
     tabButtons.forEach((b) => {
       const on = b.dataset.filter === cat;
       b.classList.toggle('is-active', on);
@@ -191,12 +194,12 @@
   });
 
   /* ---------- search ---------- */
-  const search = $('search');
-  if (search) {
-    search.addEventListener('input', () => {
-      const q = search.value.trim().toLowerCase();
+  const searchInputs = [$('search'), $('search-m')].filter(Boolean);
+  const runSearch = (value, source) => {
+      searchInputs.forEach((el) => { if (el !== source) el.value = value; });
+      const q = value.trim().toLowerCase();
       if (!q) {
-        applyFilter(document.querySelector('.tab.is-active')?.dataset.filter || 'all');
+        applyFilter(currentFilter);
         return;
       }
       tabButtons.forEach((b) => {
@@ -211,8 +214,10 @@
         if (!own.length) return;
         sec.classList.toggle('is-empty', !own.some((el) => !el.hidden));
       });
-    });
-  }
+  };
+  searchInputs.forEach((el) => {
+    el.addEventListener('input', () => runSearch(el.value, el));
+  });
 
   /* ---------- bottom nav highlight ---------- */
   const navLinks = [...document.querySelectorAll('.bottom-nav a')];
