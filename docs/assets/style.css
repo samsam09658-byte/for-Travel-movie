@@ -66,11 +66,11 @@ button{font:inherit;color:inherit}
   background:rgba(255,248,241,.86);
   border-bottom:1px solid rgba(241,224,212,.9);
 }
-.header-main{display:flex;align-items:center;gap:14px;padding-block:10px;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.header-main{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-block:10px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1 0 auto}
 .brand-mark{width:44px;height:44px;border-radius:50%;box-shadow:0 4px 12px rgba(242,107,91,.22);flex:0 0 auto}
 .brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0}
-.brand-text strong{font-size:19px;letter-spacing:.02em;font-weight:900;color:var(--ink)}
+.brand-text strong{font-size:19px;letter-spacing:.02em;font-weight:900;color:var(--ink);white-space:nowrap}
 .brand-text em{font-style:normal;font-size:11.5px;color:var(--ink-dim);letter-spacing:0;white-space:nowrap}
 
 .header-tools{display:flex;align-items:center;gap:8px}
@@ -104,6 +104,36 @@ button{font:inherit;color:inherit}
 .tab:hover{border-color:var(--coral);color:var(--coral-deep)}
 .tab.is-active{background:var(--coral);border-color:var(--coral);color:#fff;box-shadow:0 6px 16px rgba(242,107,91,.28)}
 .tab:focus-visible{outline:2px solid var(--coral-deep);outline-offset:2px}
+
+/* 헤더 · 모바일: 화면을 붙잡지 않고 한 번만 지나가는 슬림 헤더 (FUKUNYAN 세로 꺾임 방지 포함) */
+@media (max-width:859px){
+  .site-header{position:static}
+  .header-main{flex-wrap:wrap;gap:8px 10px;padding-block:8px}
+  .brand{flex:1 0 auto;gap:8px}
+  .brand-mark{width:34px;height:34px;box-shadow:0 2px 8px rgba(242,107,91,.18)}
+  .brand-text{line-height:1.12}
+  .brand-text strong{font-size:16.5px;white-space:nowrap}
+  .brand-text em{font-size:10.5px}
+  .header-tools{margin-left:auto;gap:6px;flex-wrap:wrap;justify-content:flex-end;row-gap:6px}
+  .cafe-link{padding:7px 11px;font-size:12px;gap:4px}
+  .sb-head{gap:5px;margin-left:0}
+  .sb-btn{padding:7px 10px;font-size:12px}
+  .header-search{padding-top:4px}
+  .search.search--mobile{padding:8px 13px}
+  .tabs{padding-block:7px;gap:6px}
+  .tab{padding:6px 12px;font-size:12.5px}
+  /* PR 카드가 한 칸짜리 그리드에서 max-content 로 밀려 가로 스크롤을 만들던 문제 방지 */
+  .pr-card{grid-template-columns:minmax(0,1fr)}
+  .pr-jp,.pr-side{min-width:0}
+}
+/* 본문·여백도 모바일에서 한결 여유 있게 */
+@media (max-width:768px){
+  :root{--pad:18px}
+  .section{padding-block:clamp(24px,5.4vw,40px)}
+  .section-head{margin-bottom:16px}
+  .card :where(p){line-height:1.62}
+  .card-body{padding:18px}
+}
 
 /* ---------- hero ---------- */
 .hero{padding-block:clamp(22px,4vw,44px) clamp(8px,2vw,16px)}
