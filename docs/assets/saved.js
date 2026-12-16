@@ -2,14 +2,14 @@
    Supabase Auth(メール・Google) と saved_items テーブルを使います。
    設定は同ページの window.SUPABASE_CONFIG (app.js の先頭) をそのまま読みます。
    キーが空のときは「準備中」表示だけ行い、ページの他の機能は止めません。 */
-window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
+window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'busan', lang: 'ja' };
 
 (() => {
   'use strict';
 
   const CFG = window.SAVED_CONFIG || {};
   const SITE = CFG.site || 'busan';
-  const LANG = CFG.lang === 'ko' ? 'ko' : 'ja';
+  const LANG = CFG.lang === 'ko' ? 'ko' : CFG.lang === 'zh-TW' ? 'zh-TW' : 'ja';
   /* app.js が window.SUPABASE_CONFIG を入れた後に読む（下の boot で再取得） */
   const readCfg = () => {
     const sb = window.SUPABASE_CONFIG || {};
@@ -28,6 +28,7 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
       email: 'メールアドレス',
       password: 'パスワード（8文字以上）',
       nickname: 'ニックネーム（任意）',
+      optin: '福岡の新しい宿オープン情報・限定クーポンをメールで受け取る（任意）',
       signin: 'ログイン',
       signup: '新規登録',
       google: 'Googleで続ける',
@@ -72,6 +73,7 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
       email: '이메일',
       password: '비밀번호 (8자 이상)',
       nickname: '닉네임 (선택)',
+      optin: '후쿠오카 새 숙소 오픈 소식·한정 쿠폰을 이메일로 받기 (선택)',
       signin: '로그인',
       signup: '회원가입',
       google: 'Google로 계속하기',
@@ -107,6 +109,51 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
       savedOn: '저장일',
       loginHint: '이메일로 가입하거나 Google로 계속할 수 있어요.',
       snsNote: '카카오·LINE 로그인은 준비 중입니다.'
+    },
+    'zh-TW': {
+      login: '登入',
+      mybox: '收藏箱',
+      loginTitle: '登入 / 註冊會員',
+      loginLead: '收藏的資訊，用同一個帳號在任何裝置都能查看。',
+      email: '電子郵件',
+      password: '密碼（8 個字元以上）',
+      nickname: '暱稱（選填）',
+      optin: '接收福岡新住宿開幕資訊與限定優惠券通知（選填）',
+      signin: '登入',
+      signup: '註冊新帳號',
+      google: '使用 Google 繼續',
+      or: '或',
+      logout: '登出',
+      saved: '已儲存',
+      removed: '已取消儲存',
+      needLogin: '登入後就能儲存。',
+      boxTitle: '收藏箱（我的筆記）',
+      boxEmpty: '還沒有收藏任何資訊。按卡片上的 ☆ 就會收藏到這裡。',
+      boxLead: '可以把喜歡的地點・住宿・優惠券連同備註存起來。',
+      memo: '備註',
+      memoPh: '例如：第2天中午要去 / 預算 1 萬韓元',
+      add: '自己新增',
+      addTitle: '標題',
+      addPh: '想去的地點・店名等',
+      delete: '刪除',
+      close: '關閉',
+      tabAll: '全部',
+      tabHotel: '住宿',
+      tabFood: '美食',
+      tabTip: '資訊',
+      working: '處理中…',
+      badEmail: '請確認電子郵件格式。',
+      badPass: '密碼請輸入 8 個字元以上。',
+      signupOk: '註冊完成，正在登入…',
+      confirmMail: '已寄出驗證信。請開啟信中的連結後再登入。',
+      errAuth: '無法登入。請確認電子郵件與密碼。',
+      notReady: '目前正在準備中，請再稍等一下。',
+      preparing: '正在準備登入功能。',
+      greet: '，您好',
+      items: '筆',
+      savedOn: '收藏日',
+      loginHint: '可以用電子郵件註冊，或使用 Google 繼續。',
+      snsNote: 'Kakao・LINE 登入正在準備中。'
     }
   }[LANG];
 
@@ -155,6 +202,7 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
              <label>${T.email}<input type="email" id="sb-email" autocomplete="email" required></label>
              <label>${T.password}<input type="password" id="sb-pass" autocomplete="current-password" minlength="8" required></label>
              <label id="sb-nick-wrap">${T.nickname}<input type="text" id="sb-nick" autocomplete="nickname" maxlength="20"></label>
+             <label class="sb-optin" id="sb-optin-wrap"><input type="checkbox" id="sb-optin"><span>${T.optin}</span></label>
              <div class="sb-row">
                <button type="submit" class="sb-primary" id="sb-signin">${T.signin}</button>
                <button type="button" class="sb-ghost" id="sb-signup">${T.signup}</button>
@@ -218,7 +266,7 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
       btn.dataset.title = title;
       btn.dataset.cat = CARD_CATS[card.dataset.cat] || 'tip';
       btn.setAttribute('aria-pressed', 'false');
-      btn.setAttribute('aria-label', LANG === 'ja' ? '保存する' : '저장하기');
+      btn.setAttribute('aria-label', LANG === 'ja' ? '保存する' : LANG === 'ko' ? '저장하기' : '收藏');
       btn.textContent = '☆';
       btn.addEventListener('click', (ev) => {
         ev.preventDefault();
@@ -273,7 +321,7 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
 
   function itemHTML(it) {
     const d = it.created_at ? new Date(it.created_at) : null;
-    const date = d && !isNaN(d) ? d.toLocaleDateString(LANG === 'ja' ? 'ja-JP' : 'ko-KR', { month: 'numeric', day: 'numeric' }) : '';
+    const date = d && !isNaN(d) ? d.toLocaleDateString(LANG === 'ja' ? 'ja-JP' : LANG === 'ko' ? 'ko-KR' : 'zh-TW', { month: 'numeric', day: 'numeric' }) : '';
     const link = it.url
       ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>`
       : esc(it.title);
@@ -507,7 +555,7 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
       const s = await client.auth.getSession();
       user = (s.data && s.data.session && s.data.session.user) || null;
       paintAuth();
-      await saveProfile();
+      await saveProfile(isSignup ? { marketingOptIn: !!($('#sb-optin') && $('#sb-optin').checked) } : null);
       await loadItems();
       if (user) closeModal();
     } catch (e) {
@@ -515,17 +563,24 @@ window.SAVED_CONFIG = window.SAVED_CONFIG || { site: 'fukunyan', lang: 'ko' };
     }
   }
 
-  async function saveProfile() {
+  async function saveProfile(extra) {
     if (!client || !user) return;
     try {
       const meta = user.user_metadata || {};
-      await client.from('profiles').upsert({
+      const row = {
         id: user.id,
         site: SITE,
         provider: (user.app_metadata || {}).provider || 'email',
         email: user.email || null,
-        nickname: meta.nickname || meta.name || null
-      }, { onConflict: 'id,site' });
+        nickname: meta.nickname || meta.name || null,
+        preferred_city: SITE === 'busan' ? 'busan' : 'fukuoka'
+      };
+      /* 신규 회원가입 때만 선택한 수신 동의를 기록합니다(로그인 시 기존 값 유지). */
+      if (extra && typeof extra.marketingOptIn === 'boolean') {
+        row.marketing_opt_in = extra.marketingOptIn;
+        row.marketing_opt_in_at = extra.marketingOptIn ? new Date().toISOString() : null;
+      }
+      await client.from('profiles').upsert(row, { onConflict: 'id,site' });
     } catch (e) {}
   }
 
