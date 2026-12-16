@@ -10,7 +10,7 @@
      url      Supabase → Project Settings → API → Project URL
      anonKey  Supabase → Project Settings → API → anon public key
    The matching table/policy SQL is in work/supabase_setup.sql. */
-window.SUPABASE_CONFIG = { url: "", anonKey: "" };
+window.SUPABASE_CONFIG = { url: "https://kyuysseapxdvtnzbpudu.supabase.co", anonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt5dXlzc2VhcHhkdnRuemJwdWR1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczOTM1MTQsImV4cCI6MjExMjk2OTUxNH0._DYMN86UhMP2_y2cMGtF5v7lzAwQa7jHOWPWzfPfUzw" };
 
 (() => {
   'use strict';
@@ -444,7 +444,8 @@ window.SUPABASE_CONFIG = { url: "", anonKey: "" };
     }
     try {
       const mod = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
-      qnaClient = mod.createClient(SB_URL, SB_KEY);
+      qnaClient = window.__SB_CLIENT || mod.createClient(SB_URL, SB_KEY);
+      window.__SB_CLIENT = qnaClient;
       const { data } = await qnaClient.auth.getSession();
       qnaUser = (data && data.session && data.session.user) || null;
       paintQnaUser();
