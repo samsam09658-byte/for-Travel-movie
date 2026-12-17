@@ -35,7 +35,8 @@
 <meta name="twitter:title" content="후쿠냥 FUKUNYAN · 후쿠오카 여행·쿠폰·숙소 가이드">
 <meta name="twitter:description" content="현지인이 전하는 후쿠오카 맛집·할인·숙소 + 실시간 날씨·환율.">
 <meta name="twitter:image" content="https://samsam09658-byte.github.io/for-Travel-movie/assets/og.png">
-<link rel="stylesheet" href="assets/style.css?v=20261216d">
+<link rel="stylesheet" href="assets/style.css?v=20261217a">
+<link rel="stylesheet" href="assets/vendor/leaflet.css?v=20261217">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -90,6 +91,9 @@
       <button class="tab" role="tab" aria-selected="false" data-filter="food">맛집·쿠폰</button>
       <button class="tab" role="tab" aria-selected="false" data-filter="stay">숙소·패스</button>
       <button class="tab" role="tab" aria-selected="false" data-filter="pr">제휴·PR</button>
+      <a class="tab tab--jump" href="#explore"><span aria-hidden="true">🗺️</span> 지도</a>
+      <a class="tab tab--jump" href="#course"><span aria-hidden="true">⏱️</span> 코스</a>
+      <a class="tab tab--jump" href="#myroute"><span aria-hidden="true">🧳</span> 내 동선 <b class="tab-count" id="trip-tab-count" hidden>0</b></a>
       <a class="tab tab--jump" href="#qna"><span aria-hidden="true">💬</span> Q&amp;A</a>
       <a class="tab tab--jump" href="#community"><span aria-hidden="true">🗣️</span> 후기·질문</a>
       <a class="tab tab--jump" href="#taxi-share"><span aria-hidden="true">🚕</span> 택시 쉐어</a>
@@ -185,6 +189,103 @@
           <h3><span aria-hidden="true">💱</span> 환전은 100엔 기준으로</h3>
           <p>“100엔에 몇 원”으로 계산하면 현장에서 바로 비교됩니다. 공항보다 시내 ATM·카드 결제가 유리한 경우가 많고, 결제 전 앱에 표시되는 원화 금액을 한 번 더 확인하세요.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPLORE MAP -->
+  <section class="section explore-section" id="explore">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">EXPLORE FUKUOKA</p>
+          <h2>🗺️ 후쿠오카 탐험 지도</h2>
+        </div>
+        <p class="section-note">핀을 누르면 한 줄 특징 · 섹션 이동 · 구글맵 길찾기 · 동선 담기</p>
+      </div>
+
+      <div class="xp-chips" id="xp-cats" role="group" aria-label="지도 카테고리 필터">
+        <button class="xp-chip is-active" type="button" data-pcat="all" aria-pressed="true">전체</button>
+        <button class="xp-chip" type="button" data-pcat="food" aria-pressed="false">🍜 맛집·야타이</button>
+        <button class="xp-chip" type="button" data-pcat="shop" aria-pressed="false">🛍️ 쇼핑·카페</button>
+        <button class="xp-chip" type="button" data-pcat="near" aria-pressed="false">♨️ 근교·온천</button>
+      </div>
+
+      <div class="xp-map-wrap">
+        <div id="xp-map" role="application" aria-label="후쿠오카 인터랙티브 탐험 지도"></div>
+        <div class="xp-map-tools">
+          <button type="button" class="xp-map-btn" id="xp-fit-all">⤢ 근교까지 전체</button>
+          <button type="button" class="xp-map-btn" id="xp-fit-city">📍 시내만</button>
+        </div>
+        <p class="xp-map-fallback" id="xp-map-fallback" hidden>지도를 불러오지 못했어요. 아래 스팟 목록에서 골라 주세요.</p>
+      </div>
+      <p class="xp-map-hint">‘♨️ 근교·온천’이나 ‘⤢ 근교까지 전체’를 누르면 공항·다자이후·유후인·벳푸까지 보여요 · 지도 ⓒ OpenStreetMap contributors</p>
+      <ul class="xp-spot-list" id="xp-spot-list" aria-label="지도 스팟 목록"></ul>
+    </div>
+  </section>
+
+  <!-- QUICK COURSE -->
+  <section class="section course-section" id="course">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">QUICK COURSES</p>
+          <h2>⏱️ 몇 시간 있으세요? / 누구랑?</h2>
+        </div>
+        <p class="section-note">칩을 누르면 그 상황에 맞는 추천 동선 카드로 바로 바뀌어요</p>
+      </div>
+
+      <div class="xp-chips" id="course-chips" role="group" aria-label="가용 시간별 퀵 코스">
+        <button class="xp-chip is-active" type="button" data-course="quick2" aria-pressed="true">⚡ 2시간 틈새</button>
+        <button class="xp-chip" type="button" data-course="half" aria-pressed="false">🌤️ 반나절</button>
+        <button class="xp-chip" type="button" data-course="ip2d1" aria-pressed="false">🧳 1박 2일 핵심</button>
+        <button class="xp-chip" type="button" data-course="rain" aria-pressed="false">☔ 비 오는 날</button>
+        <button class="xp-chip" type="button" data-course="first" aria-pressed="false">⭐ 첫 방문 필수</button>
+      </div>
+      <div class="xp-chips who-chips" id="who-chips" role="group" aria-label="누구와 함께하는지">
+        <span class="who-label">누구랑?</span>
+        <button class="xp-chip xp-chip--who is-active" type="button" data-who="solo" aria-pressed="true">🙋 혼자</button>
+        <button class="xp-chip xp-chip--who" type="button" data-who="couple" aria-pressed="false">💑 커플</button>
+        <button class="xp-chip xp-chip--who" type="button" data-who="family" aria-pressed="false">👨‍👩‍👧 가족</button>
+        <button class="xp-chip xp-chip--who" type="button" data-who="friends" aria-pressed="false">🧑‍🤝‍🧑 친구</button>
+      </div>
+      <div id="course-panel"></div>
+      <p class="sr-only" id="course-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- MY ROUTE -->
+  <section class="section route-section" id="myroute">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">MY FUKUOKA ROUTE</p>
+          <h2>🧳 내 후쿠오카 동선 <span class="trip-count-badge" id="trip-count">0</span></h2>
+        </div>
+        <p class="section-note">지도 핀·코스에서 ‘＋ 동선 담기’를 누르면 순서대로 여기에 쌓여요</p>
+      </div>
+
+      <div class="route-card">
+        <div class="route-empty" id="trip-empty">
+          <p class="route-empty-emoji" aria-hidden="true">🐱</p>
+          <p><strong>아직 담은 스팟이 없어요.</strong><br>위 탐험 지도의 핀을 누르거나 퀵 코스에서 <b>＋ 동선 담기</b>를 눌러 보세요.</p>
+          <button type="button" class="btn ghost small" id="trip-popular">⭐ 인기 5곳 한 번에 담기</button>
+        </div>
+
+        <div class="route-body" id="trip-body" hidden>
+          <ol class="trip-list" id="trip-list" aria-label="내 동선 순서"></ol>
+        </div>
+
+        <div class="route-side" id="trip-side" hidden>
+          <label class="route-text-label" for="trip-text">복사·공유할 텍스트 (카카오톡·메모장에 그대로 붙여넣기)</label>
+          <textarea id="trip-text" class="route-text" rows="8" readonly placeholder="스팟을 담으면 여기에 동선 텍스트가 만들어져요."></textarea>
+          <div class="route-actions">
+            <button type="button" class="btn primary" id="trip-copy" disabled>📋 원클릭 복사</button>
+            <button type="button" class="btn ghost" id="trip-share" disabled>📤 공유 (카카오톡)</button>
+            <button type="button" class="retry" id="trip-clear" disabled>비우기</button>
+          </div>
+          <p class="fine" id="trip-msg" role="status" aria-live="polite"></p>
+        </div>
       </div>
     </div>
   </section>
@@ -694,5 +795,7 @@
 <script src="assets/saved.js?v=20261216e" defer></script>
 <script src="assets/app.js?v=20261216a" defer></script>
 <script src="assets/community.js?v=20261216b" defer></script>
+<script src="assets/vendor/leaflet.js?v=20261217" defer></script>
+<script src="assets/explore.js?v=20261217a" defer></script>
 </body>
 </html>
