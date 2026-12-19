@@ -11,7 +11,7 @@
  *  visitors receive the new file set on their next launch.
  */
 const CACHE_PREFIX = 'for-travel-movie-';
-const CACHE_VERSION = 'v20261219a';
+const CACHE_VERSION = 'v20261219b';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* Relative to the worker scope → https://…/for-Travel-movie/<path> */
