@@ -11,13 +11,17 @@
  *  visitors receive the new file set on their next launch.
  */
 const CACHE_PREFIX = 'for-travel-movie-';
-const CACHE_VERSION = 'v20261219b';
+const CACHE_VERSION = 'v20261220a';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* Relative to the worker scope → https://…/for-Travel-movie/<path> */
 const PRECACHE = [
   'index.html',
+  'ja/index.html',
+  'en/index.html',
   'manifest.json',
+  'ja/manifest.json',
+  'en/manifest.json',
   'assets/style.css',
   'assets/app.js',
   'assets/saved.js',

@@ -1,0 +1,69 @@
+{
+  "id": "/for-Travel-movie/ja/",
+  "name": "フクニャン FUKUNYAN · 福岡旅行ガイド",
+  "short_name": "フクニャン",
+  "description": "福岡の地元人が伝えるグルメ・クーポン・宿ガイド。リアルタイムの天気と7日予報、円相場、イベント・ポップアップ、公式クーポンと提携宿・パスを1ページに。",
+  "lang": "ja",
+  "dir": "ltr",
+  "start_url": "/for-Travel-movie/ja/",
+  "scope": "/for-Travel-movie/ja/",
+  "display": "standalone",
+  "background_color": "#fff8f1",
+  "theme_color": "#fff8f1",
+  "categories": [
+    "travel",
+    "navigation"
+  ],
+  "icons": [
+    {
+      "src": "../assets/icon-192.png?v=20261220a",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "../assets/icon-512.png?v=20261220a",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "リアルタイム天気・相場",
+      "short_name": "天気・相場",
+      "url": "/for-Travel-movie/ja/#live",
+      "icons": [
+        {
+          "src": "../assets/icon-192.png?v=20261220a",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "福岡探検マップ",
+      "short_name": "地図",
+      "url": "/for-Travel-movie/ja/#explore",
+      "icons": [
+        {
+          "src": "../assets/icon-192.png?v=20261220a",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "わたしのルート",
+      "short_name": "ルート",
+      "url": "/for-Travel-movie/ja/#myroute",
+      "icons": [
+        {
+          "src": "../assets/icon-192.png?v=20261220a",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

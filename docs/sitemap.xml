@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://samsam09658-byte.github.io/for-Travel-movie/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <link rel="alternate" hreflang="ko" href="https://samsam09658-byte.github.io/for-Travel-movie/">
+    <link rel="alternate" hreflang="ja" href="https://samsam09658-byte.github.io/for-Travel-movie/ja/">
+    <link rel="alternate" hreflang="en" href="https://samsam09658-byte.github.io/for-Travel-movie/en/">
+    <link rel="alternate" hreflang="x-default" href="https://samsam09658-byte.github.io/for-Travel-movie/">
+  </url>
+  <url>
+    <loc>https://samsam09658-byte.github.io/for-Travel-movie/ja/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <link rel="alternate" hreflang="ko" href="https://samsam09658-byte.github.io/for-Travel-movie/">
+    <link rel="alternate" hreflang="ja" href="https://samsam09658-byte.github.io/for-Travel-movie/ja/">
+    <link rel="alternate" hreflang="en" href="https://samsam09658-byte.github.io/for-Travel-movie/en/">
+    <link rel="alternate" hreflang="x-default" href="https://samsam09658-byte.github.io/for-Travel-movie/">
+  </url>
+  <url>
+    <loc>https://samsam09658-byte.github.io/for-Travel-movie/en/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <link rel="alternate" hreflang="ko" href="https://samsam09658-byte.github.io/for-Travel-movie/">
+    <link rel="alternate" hreflang="ja" href="https://samsam09658-byte.github.io/for-Travel-movie/ja/">
+    <link rel="alternate" hreflang="en" href="https://samsam09658-byte.github.io/for-Travel-movie/en/">
+    <link rel="alternate" hreflang="x-default" href="https://samsam09658-byte.github.io/for-Travel-movie/">
   </url>
 </urlset>

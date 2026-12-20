@@ -1121,3 +1121,22 @@ html.pwa-is-standalone .pwa-install-btn{display:none !important}
 }
 .pwa-modal-ok:hover{background:var(--pwa-acc-deep)}
 body.pwa-modal-open{overflow:hidden}
+
+/* 언어 전환 (ko / ja / en) */
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow-sm);font-size:11.5px;font-weight:800;line-height:1;white-space:nowrap;flex:0 0 auto}
+.lang-switch a,.lang-switch .lang-cur{display:inline-flex;align-items:center;padding:5px 9px;border-radius:999px;color:var(--ink-soft);text-decoration:none}
+.lang-switch .lang-cur{background:var(--coral);color:#fff}
+.lang-switch a:hover,.lang-switch a:focus-visible{color:var(--coral-deep);background:#fff5ef}
+.lang-switch--desktop{display:none}
+@media (min-width:860px){
+  .lang-switch--desktop{display:inline-flex}
+  .lang-switch--mobile{display:none}
+}
+@media (max-width:859px){
+  .header-search{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .lang-switch--mobile{margin-left:auto}
+}
+@media (max-width:380px){
+  .lang-switch{font-size:10.5px}
+  .lang-switch a,.lang-switch .lang-cur{padding:4px 6px}
+}
