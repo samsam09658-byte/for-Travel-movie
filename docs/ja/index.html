@@ -45,7 +45,7 @@
 <meta name="twitter:title" content="フクニャン FUKUNYAN · 福岡旅行・クーポン・宿ガイド">
 <meta name="twitter:description" content="地元人が伝える福岡のグルメ・割引・宿＋今の天気・相場。">
 <meta name="twitter:image" content="https://samsam09658-byte.github.io/for-Travel-movie/assets/og.png">
-<link rel="stylesheet" href="../assets/style.css?v=20261220a">
+<link rel="stylesheet" href="../assets/style.css?v=20261220b">
 <link rel="stylesheet" href="../assets/vendor/leaflet.css?v=20261220a">
 <script type="application/ld+json">
 {
@@ -114,6 +114,7 @@
       <a class="tab tab--jump" href="#qna"><span aria-hidden="true">💬</span> Q&amp;A</a>
       <a class="tab tab--jump" href="#community"><span aria-hidden="true">🗣️</span> クチコミ・質問</a>
       <a class="tab tab--jump" href="#taxi-share"><span aria-hidden="true">🚕</span> タクシー相乗り</a>
+      <a class="tab tab--jump" href="#bus"><span aria-hidden="true">🚌</span> 郊外バス</a>
     </div>
   </div>
 </header>
@@ -140,6 +141,7 @@
           <a href="#stay-hanin"><span aria-hidden="true">🏠</span> 韓国語OKの宿</a>
           <a href="https://3ha.in/r/886968" target="_blank" rel="noopener sponsored nofollow"><span aria-hidden="true">🚇</span> 地下鉄パス</a>
           <a href="https://3ha.in/r/886958" target="_blank" rel="noopener sponsored nofollow"><span aria-hidden="true">📱</span> eSIM</a>
+          <a href="#bus"><span aria-hidden="true">🚌</span> 郊外バス時刻表</a>
         </div>
       </div>
       <div class="hero-art">
@@ -557,6 +559,234 @@
     </div>
   </section>
 
+
+  <!-- BUS TIMETABLE -->
+  <section class="section bus-section" id="bus">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">KYUSHU HIGHWAY BUS &amp; DAY TRIPS</p>
+          <h2>🚌 福岡近郊バス・アクセス時刻表</h2>
+        </div>
+        <p class="section-note">博多・天神発基準 · 2026年12月 公式案内で確認</p>
+      </div>
+      <p class="bus-lead">由布院・別府・熊本・長崎・太宰府・糸島・小倉へ。予約なしで乗れるバスから座席指定の高速バスまで一覧で比較できます。運賃は大人片道の通常料金で、季節・曜日・道路状況により変わる場合があります。</p>
+      <div class="xp-chips bus-chips" role="group" aria-label="路線フィルター">
+        <button type="button" class="xp-chip bus-chip is-active" data-bus-filter="all" aria-pressed="true">すべて</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="yufuin" aria-pressed="false">♨️ 由布院</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="beppu" aria-pressed="false">🌋 別府</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="kumamoto" aria-pressed="false">🏯 熊本</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="nagasaki" aria-pressed="false">⛪ 長崎</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="dazaifu" aria-pressed="false">⛩️ 太宰府</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="itoshima" aria-pressed="false">🌊 糸島</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="kokura" aria-pressed="false">🏙️ 小倉</button>
+      </div>
+      <div class="bus-grid" id="bus-grid" aria-live="polite">
+      <article class="bus-card" data-bus="yufuin">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">♨️</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「ゆふいん号」 · 西鉄・日田バス・亀の井バス</p>
+            <h3>由布院温泉 <small>由布院</small></h3>
+          </div>
+          <span class="bus-tag">予約制</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>乗り場</dt><dd>博多バスターミナル 3F 34番 · 西鉄天神高速BT 5番 · 福岡空港国際線</dd></div>
+            <div class="bus-fact"><dt>始発・終発</dt><dd>博多 08:48~16:48 · 天神 08:25~16:25(終便は由布院 18:59着) / 由布院発 08:00~17:00</dd></div>
+            <div class="bus-fact"><dt>本数・間隔</dt><dd>1日14往復 · 60~120分間隔</dd></div>
+            <div class="bus-fact"><dt>所要時間</dt><dd>約2時間25分(天神→由布院駅前)</dd></div>
+            <div class="bus-fact"><dt>運賃</dt><dd>片道3,250円 · WEB早割7 2,880円 · 「とりっぷきっぷゆふいん」7,200円(往復+Myべっぷ2日間フリー券)</dd></div>
+            <div class="bus-fact"><dt>予約</dt><dd>座席指定制 · 乗車日の前月同日08:00から予約可</dd></div>
+        </dl>
+        <p class="bus-tip">💡 JR特急「ゆふいんの森」は全席指定・約2時間14分・6,130円(九州ネットきっぷ5,600円)。時間はほぼ同じで、バスのほうが約半額です。別府も続けて行くなら「とりっぷきっぷゆふいん」が便利。</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.highwaybus.com/gp/info/lineDetail?lineGroupNo=14&amp;lineId=482" target="_blank" rel="noopener">公式時刻表・予約(ハイウェイバスドットコム)</a><a class="btn ghost small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/" target="_blank" rel="noopener">西鉄 路線案内</a></div>
+      </article>
+      <article class="bus-card" data-bus="beppu">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🌋</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「とよのくに号」 · 西鉄・亀の井バス</p>
+            <h3>別府温泉 <small>別府</small></h3>
+          </div>
+          <span class="bus-tag">予約制</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>乗り場</dt><dd>博多バスターミナル 3F 34番 · 西鉄天神高速BT 5番 · 福岡空港国際線 2番</dd></div>
+            <div class="bus-fact"><dt>始発・終発</dt><dd>博多 07:40~21:08 · 天神 07:59~21:24 / 別府(北浜)発 06:30~20:00</dd></div>
+            <div class="bus-fact"><dt>本数・間隔</dt><dd>1日12往復 · 60~90分間隔</dd></div>
+            <div class="bus-fact"><dt>所要時間</dt><dd>約2時間49分(天神→別府北浜)</dd></div>
+            <div class="bus-fact"><dt>運賃</dt><dd>片道3,250円 · WEB往復割 5,760円 · WEB回数券(4枚) 10,000円</dd></div>
+            <div class="bus-fact"><dt>予約</dt><dd>座席指定制 · 前月同日08:00から予約可</dd></div>
+        </dl>
+        <p class="bus-tip">💡 別府北浜②のりば(スタバ前)乗車、鉄輪②からも乗車できます。地獄めぐりへは鉄輪口で下車。博多BT 07:40発なら約2時間43分で別府に着きます。</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/beppu/" target="_blank" rel="noopener">西鉄 路線案内</a><a class="btn ghost small" href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">公式予約(ハイウェイバスドットコム)</a></div>
+      </article>
+      <article class="bus-card" data-bus="kumamoto">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🏯</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「ひのくに号」 · 西鉄・九州産交バス</p>
+            <h3>熊本 <small>熊本</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">予約不要</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>乗り場</dt><dd>博多バスターミナル 3F 38番 · 西鉄天神高速BT 3番 · 福岡空港</dd></div>
+            <div class="bus-fact"><dt>始発・終発</dt><dd>博多 06:08~22:48 · 天神 終便 22:30</dd></div>
+            <div class="bus-fact"><dt>本数・間隔</dt><dd>平日82往復 · 土日祝91往復 · 5~30分間隔</dd></div>
+            <div class="bus-fact"><dt>所要時間</dt><dd>約2時間10~20分(天神→熊本桜町BT) · 福岡空港→熊本 約2時間</dd></div>
+            <div class="bus-fact"><dt>運賃</dt><dd>片道2,500円 · 往復4,700円</dd></div>
+            <div class="bus-fact"><dt>予約</dt><dd>座席定員制(原則予約不要) — 光の森系統と熊本桜町BT 04:35発のみ予約制</dd></div>
+        </dl>
+        <p class="bus-tip">💡 九州新幹線(みずほ・さくら)は最速33分と速いですが、運賃はバス(2,500円)の2倍以上。バスは全便クレカタッチ決済可、西鉄便は全席コンセント付きです。</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/hinokuni/" target="_blank" rel="noopener">西鉄 路線案内</a><a class="btn ghost small" href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">公式予約(ハイウェイバスドットコム)</a></div>
+      </article>
+      <article class="bus-card" data-bus="nagasaki">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">⛪</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「九州号」 · 九州急行バス</p>
+            <h3>長崎 <small>長崎</small></h3>
+          </div>
+          <span class="bus-tag">予約制</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>乗り場</dt><dd>博多バスターミナル 3F 37番 · 西鉄天神高速BT 4番 · 福岡空港国際線</dd></div>
+            <div class="bus-fact"><dt>始発・終発</dt><dd>博多 05:59~22:34 · 天神 06:15~22:50</dd></div>
+            <div class="bus-fact"><dt>本数・間隔</dt><dd>月~木 37往復 · 金土日祝 46往復(約15~30分間隔)</dd></div>
+            <div class="bus-fact"><dt>所要時間</dt><dd>最速2時間7分(天神→長崎駅前)</dd></div>
+            <div class="bus-fact"><dt>運賃</dt><dd>片道2,900円 · 往復5,400円 · WEB回数券(4枚) 9,000円(1枚2,250円)</dd></div>
+            <div class="bus-fact"><dt>予約</dt><dd>座席指定制 · 前月同日08:00から予約可(週末は満席が多い)</dd></div>
+        </dl>
+        <p class="bus-tip">💡 嬉野温泉へは一部の各停便のみ嬉野バスセンターに停車(嬉野インターは市街まで車で約10分)。空港経由の各停便もあるので予約時に経由地を確認してください。</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://kyushugo.co.jp/timetable" target="_blank" rel="noopener">九州号 公式時刻表</a><a class="btn ghost small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/kyushugo/" target="_blank" rel="noopener">西鉄 路線案内</a></div>
+      </article>
+      <article class="bus-card" data-bus="dazaifu">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">⛩️</span>
+          <div class="bus-title">
+            <p class="bus-kicker">太宰府ライナーバス「旅人」 · 西鉄</p>
+            <h3>太宰府 <small>太宰府</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">予約不要</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>乗り場</dt><dd>博多バスターミナル 1F 11番(市内バス) · 福岡空港国際線</dd></div>
+            <div class="bus-fact"><dt>始発・終発</dt><dd>博多 08:00~17:10(14時以降発は空港経由せず直行)</dd></div>
+            <div class="bus-fact"><dt>本数・間隔</dt><dd>平日28便 · 土日祝36~37便(約12~20分間隔)</dd></div>
+            <div class="bus-fact"><dt>所要時間</dt><dd>約33~42分(直行便33分)</dd></div>
+            <div class="bus-fact"><dt>運賃</dt><dd>片道800円(IC・タッチ決済 780円) · 福岡空港国際線→太宰府 700円(680円)</dd></div>
+            <div class="bus-fact"><dt>予約</dt><dd>予約不要(満員の場合は乗車不可)</dd></div>
+        </dl>
+        <p class="bus-tip">💡 天神からなら西鉄電車(天神大牟田線 特急→二日市乗換→太宰府線)が480円・約25~30分でお得。博多→天神は地下鉄で約5分(210円)。</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/rosen/dazaihu_liner/" target="_blank" rel="noopener">西鉄 太宰府ライナーバス案内</a><a class="btn ghost small" href="https://jik.nishitetsu.jp/" target="_blank" rel="noopener">西鉄 時刻・運賃検索</a></div>
+      </article>
+      <article class="bus-card" data-bus="itoshima">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🌊</span>
+          <div class="bus-title">
+            <p class="bus-kicker">昭和バス「ウエストコーストライナー」</p>
+            <h3>糸島(二見ヶ浦) <small>糸島</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">予約不要</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>乗り場</dt><dd>博多バスターミナル 3F 32番 · 天神3・4丁目 · 中洲</dd></div>
+            <div class="bus-fact"><dt>始発・終発</dt><dd>博多 08:48~14:28 / 伊都営業所発 10:51~17:21(土日祝 18:26)</dd></div>
+            <div class="bus-fact"><dt>本数・間隔</dt><dd>平日12往復 · 土日祝14往復</dd></div>
+            <div class="bus-fact"><dt>所要時間</dt><dd>博多→二見ヶ浦 約60分 · 天神→二見ヶ浦 約40分</dd></div>
+            <div class="bus-fact"><dt>運賃</dt><dd>片道1,400円(二見ヶ浦まで、2026-10-01改定) · 今津1,100円~伊都営業所1,500円</dd></div>
+            <div class="bus-fact"><dt>予約</dt><dd>予約不要</dd></div>
+        </dl>
+        <p class="bus-tip">💡 行きの終便が博多14:28なので午前~午後に行き、帰りは二見ヶ浦・月と太陽糸島茶房前から17:31(土日祝17:36・18:36)のバスで博多へ直行できます。地下鉄・JR筑肥線で九大学研都市駅へ出て「西の浦線」バスに乗り継ぐ方法もあります。</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.showa-bus.jp/wp-content/uploads/2026/03/0_04_westcoastliner_20260401.pdf" target="_blank" rel="noopener">昭和バス 時刻表(PDF)</a><a class="btn ghost small" href="https://www.showa-bus.jp/" target="_blank" rel="noopener">昭和バス 公式サイト</a></div>
+      </article>
+      <article class="bus-card" data-bus="kokura">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🏙️</span>
+          <div class="bus-title">
+            <p class="bus-kicker">西鉄高速バス なかたに号・ひきの号・いとうづ号</p>
+            <h3>小倉・北九州 <small>小倉</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">予約不要</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>乗り場</dt><dd>西鉄天神高速BT 2番(博多バスターミナルには停まりません)</dd></div>
+            <div class="bus-fact"><dt>始発・終発</dt><dd>天神 06時台~22:50</dd></div>
+            <div class="bus-fact"><dt>本数・間隔</dt><dd>平日83往復 · 土日祝80往復 · 5~60分間隔</dd></div>
+            <div class="bus-fact"><dt>所要時間</dt><dd>約1時間35分(天神→小倉駅前)</dd></div>
+            <div class="bus-fact"><dt>運賃</dt><dd>片道1,350円</dd></div>
+            <div class="bus-fact"><dt>予約</dt><dd>座席定員制(予約不要)</dd></div>
+        </dl>
+        <p class="bus-tip">💡 博多駅からならJR特急ソニック(約45分)が便利。門司港・小倉城へは小倉駅からJR・路線バスで。</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/nakatani/" target="_blank" rel="noopener">西鉄 路線案内</a></div>
+      </article>
+      </div>
+
+      <div class="bus-passes-head">
+        <p class="eyebrow">PASSES &amp; TOURS · PR</p>
+        <h3>何路線も乗るならパスがお得</h3>
+      </div>
+      <div class="card-grid bus-pass-grid">
+        <article class="card deal">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">バスパス</span>
+              <span class="dim">PR · Klook</span>
+            </div>
+            <h3>🎫 九州サンキューパス(SUNQパス)</h3>
+            <p>九州7県+下関・長門の高速バス・路線バス・一部フェリーが乗り放題。由布院・別府・熊本・長崎をバスで回るなら個別きっぷよりお得です。</p>
+            <ul class="ticks">
+              <li>北部九州+下関 3日券: デジタル10,000円 / 紙12,000円</li>
+              <li>全九州+下関 3日券: デジタル12,000円 / 紙14,000円・4日券 デジタル15,000円</li>
+              <li>座席指定の高速バス(ゆふいん号・とよのくに号・九州号など)は座席予約が別途必要</li>
+              <li>日本国籍のパスポートでは利用不可(短期滞在の外国旅行者向け)</li>
+            </ul>
+            <a class="btn primary full" href="https://affiliate.klook.com/redirect?aid=144596&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F28320-kyushu-sunq-pass%2F" target="_blank" rel="noopener sponsored nofollow">KlookでSUNQパスを見る</a>
+            <p class="fine">提携(PR)リンク · 公式価格・対象路線は sunqpass.jp</p>
+          </div>
+        </article>
+        <article class="card deal">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">鉄道パス</span>
+              <span class="dim">PR · Klook</span>
+            </div>
+            <h3>🚄 JR九州レールパス(北部九州)</h3>
+            <p>博多~由布院・別府・熊本・長崎を電車で回るなら。連続3日15,000円・5日17,000円(大人・JR九州公式)。ゆふいんの森の指定席も対象ですが、座席予約は別途必要です。</p>
+            <ul class="ticks">
+              <li>3日 15,000円 · 5日 17,000円(こども半額)</li>
+              <li>博多~小倉の新幹線は対象外</li>
+              <li>日本国籍のパスポートでは利用不可(短期滞在の外国旅行者向け)</li>
+            </ul>
+            <a class="btn primary full" href="https://affiliate.klook.com/redirect?aid=144596&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F2371-jr-kyushu-jr-pass%2F" target="_blank" rel="noopener sponsored nofollow">KlookでJR九州レールパスを見る</a>
+            <p class="fine">提携(PR)リンク · 公式価格は jrkyushu.co.jp</p>
+          </div>
+        </article>
+        <article class="card deal">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">ツアー</span>
+              <span class="dim">PR · Klook</span>
+            </div>
+            <h3>🚌 由布院・別府 日帰りバスツアー</h3>
+            <p>時刻表を気にせず、由布院の街歩きと別府湯めぐりを一日で。バス移動と自由時間で構成されたツアーです。</p>
+            <ul class="ticks">
+              <li>由布院散策+別府温泉を一日で</li>
+              <li>入浴料・食事の込み/別は予約画面で確認</li>
+              <li>言語・集合場所・催行条件は予約画面で確認</li>
+            </ul>
+            <a class="btn primary full" href="https://affiliate.klook.com/redirect?aid=144596&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F118077-dazaifu-yufuin-beppu-bus-tour%2F" target="_blank" rel="noopener sponsored nofollow">Klookでツアーを見る</a>
+            <p class="fine">提携(PR)リンク · 料金・含まれる内容は予約画面基準</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="fine bus-fine">※ バスの時刻・運賃は2026年12月時点の西鉄・九州急行バス・昭和バス・JR九州の公式案内に基づきます。季節・曜日・道路状況で変動することがあるため、予約・出発前に各公式リンクで最新の時刻表をご確認ください。出典: nishitetsu.jp · highwaybus.com · kyushugo.co.jp · showa-bus.jp · jrkyushu.co.jp · sunqpass.jp<br>※ パス・ツアーカードの提携リンクはアフィリエイト(PR)リンクです。予約・購入時にフクニャンが手数料を受け取ることがありますが、料金は同じです。</p>
+    </div>
+  </section>
+
   <!-- Q&A -->
   <section class="section qna-section" id="qna">
     <div class="wrap">
@@ -772,6 +1002,7 @@
       </div>
     </div>
     <nav class="footer-links" aria-label="ショートカット">
+      <a href="#bus">郊外バス時刻表</a>
       <a href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">NAVERカフェ</a>
       <a href="https://www.threads.com/@samsam096" target="_blank" rel="noopener">Threads @samsam096</a>
       <a href="mailto:samsam0963@naver.com">samsam0963@naver.com</a>
@@ -815,5 +1046,6 @@
 <script src="../assets/vendor/leaflet.js?v=20261220a" defer></script>
 <script src="../assets/explore.js?v=20261220a" defer></script>
 <script src="../assets/pwa.js?v=20261220a" defer></script>
+<script src="../assets/bus.js?v=20261220b" defer></script>
 </body>
 </html>

@@ -45,7 +45,7 @@
 <meta name="twitter:title" content="후쿠냥 FUKUNYAN · 후쿠오카 여행·쿠폰·숙소 가이드">
 <meta name="twitter:description" content="현지인이 전하는 후쿠오카 맛집·할인·숙소 + 실시간 날씨·환율.">
 <meta name="twitter:image" content="https://samsam09658-byte.github.io/for-Travel-movie/assets/og.png">
-<link rel="stylesheet" href="assets/style.css?v=20261220a">
+<link rel="stylesheet" href="assets/style.css?v=20261220b">
 <link rel="stylesheet" href="assets/vendor/leaflet.css?v=20261220a">
 <script type="application/ld+json">
 {
@@ -109,6 +109,7 @@
       <a class="tab tab--jump" href="#qna"><span aria-hidden="true">💬</span> Q&amp;A</a>
       <a class="tab tab--jump" href="#community"><span aria-hidden="true">🗣️</span> 후기·질문</a>
       <a class="tab tab--jump" href="#taxi-share"><span aria-hidden="true">🚕</span> 택시 쉐어</a>
+      <a class="tab tab--jump" href="#bus"><span aria-hidden="true">🚌</span> 근교 버스</a>
     </div>
   </div>
 </header>
@@ -135,6 +136,7 @@
           <a href="#stay-hanin"><span aria-hidden="true">🏠</span> 한인민박</a>
           <a href="https://3ha.in/r/886968" target="_blank" rel="noopener sponsored nofollow"><span aria-hidden="true">🚇</span> 지하철 패스</a>
           <a href="https://3ha.in/r/886958" target="_blank" rel="noopener sponsored nofollow"><span aria-hidden="true">📱</span> eSIM</a>
+          <a href="#bus"><span aria-hidden="true">🚌</span> 근교 버스 시간표</a>
         </div>
       </div>
       <div class="hero-art">
@@ -552,6 +554,236 @@
     </div>
   </section>
 
+
+  <!-- BUS TIMETABLE -->
+  <section class="section bus-section" id="bus">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">KYUSHU HIGHWAY BUS &amp; DAY TRIPS</p>
+          <h2>🚌 후쿠오카 근교 버스·이동 시간표</h2>
+        </div>
+        <p class="section-note">하카타·텐진 출발 기준 · 2026년 12월 공식 안내 확인</p>
+      </div>
+      <p class="bus-lead">유후인·벳푸·구마모토·나가사키·다자이후·이토시마·고쿠라까지, 예약 없이 타는 버스부터 좌석 지정 고속버스까지 한눈에 비교하세요. 요금은 성인 편도 보통 요금이고, 계절·요일·도로 상황에 따라 달라질 수 있어요.</p>
+      <div class="xp-chips bus-chips" role="group" aria-label="노선 필터">
+        <button type="button" class="xp-chip bus-chip is-active" data-bus-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="yufuin" aria-pressed="false">♨️ 유후인</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="beppu" aria-pressed="false">🌋 벳푸</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="kumamoto" aria-pressed="false">🏯 구마모토</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="nagasaki" aria-pressed="false">⛪ 나가사키</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="dazaifu" aria-pressed="false">⛩️ 다자이후</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="itoshima" aria-pressed="false">🌊 이토시마</button>
+        <button type="button" class="xp-chip bus-chip" data-bus-filter="kokura" aria-pressed="false">🏙️ 고쿠라</button>
+      </div>
+      <div class="bus-grid" id="bus-grid" aria-live="polite">
+      <article class="bus-card" data-bus="yufuin">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">♨️</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「ゆふいん号」 · 니시테쓰·히타버스·가메노이버스</p>
+            <h3>유후인 온천마을 <small>由布院</small></h3>
+          </div>
+          <span class="bus-tag">예약 필수</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>타는 곳</dt><dd>하카타 버스터미널 3F 34번 · 니시테쓰 텐진 고속BT 5번 · 후쿠오카 공항 국제선</dd></div>
+            <div class="bus-fact"><dt>첫차·막차</dt><dd>하카타 08:48~16:48 · 텐진 08:25~16:25(막차 유후인 18:59 착) / 유후인발 08:00~17:00</dd></div>
+            <div class="bus-fact"><dt>배차</dt><dd>1일 14왕복 · 60~120분 간격</dd></div>
+            <div class="bus-fact"><dt>소요 시간</dt><dd>약 2시간 25분 (텐진→유후인역)</dd></div>
+            <div class="bus-fact"><dt>요금</dt><dd>편도 3,250엔 · WEB早割7 2,880엔 · 「とりっぷきっぷゆふいん」 7,200엔(왕복+벳푸 2일 프리권)</dd></div>
+            <div class="bus-fact"><dt>예약</dt><dd>좌석지정제 · 승차일 전월 같은 날 08:00부터 예약</dd></div>
+        </dl>
+        <p class="bus-tip">💡 JR 특급 「유후인노모리」는 전석 지정·약 2시간 14분·6,130엔(온라인 5,600엔)이라 시간은 비슷하지만 요금은 버스가 거의 절반이에요. 벳푸까지 이어서 갈 계획이면 왕복과 벳푸 프리권이 묶인 「とりっぷきっぷゆふいん」이 유리합니다.</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.highwaybus.com/gp/info/lineDetail?lineGroupNo=14&amp;lineId=482" target="_blank" rel="noopener">공식 시간표·예약 (하이웨이버스닷컴)</a><a class="btn ghost small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/" target="_blank" rel="noopener">니시테쓰 노선 안내</a></div>
+      </article>
+      <article class="bus-card" data-bus="beppu">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🌋</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「とよのくに号」 · 니시테쓰·가메노이버스</p>
+            <h3>벳푸 온천 <small>別府</small></h3>
+          </div>
+          <span class="bus-tag">예약 필수</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>타는 곳</dt><dd>하카타 버스터미널 3F 34번 · 니시테쓰 텐진 고속BT 5번 · 후쿠오카 공항 국제선 2번</dd></div>
+            <div class="bus-fact"><dt>첫차·막차</dt><dd>하카타 07:40~21:08 · 텐진 07:59~21:24 / 벳푸(北浜)발 06:30~20:00</dd></div>
+            <div class="bus-fact"><dt>배차</dt><dd>1일 12왕복 · 60~90분 간격</dd></div>
+            <div class="bus-fact"><dt>소요 시간</dt><dd>약 2시간 49분 (텐진→벳푸 北浜)</dd></div>
+            <div class="bus-fact"><dt>요금</dt><dd>편도 3,250엔 · WEB 왕복 5,760엔 · WEB 4매 회수권 10,000엔</dd></div>
+            <div class="bus-fact"><dt>예약</dt><dd>좌석지정제 · 승차일 전월 같은 날 08:00부터 예약</dd></div>
+        </dl>
+        <p class="bus-tip">💡 벳푸 도착은 別府北浜 ②번 승차장(스타벅스 앞), 지옥순례 방면은 鉄輪②에서 탈 수 있어요. 하카타 BT 07:40 첫차는 약 2시간 43분 뒤 벳푸에 닿습니다.</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/beppu/" target="_blank" rel="noopener">니시테쓰 노선 안내</a><a class="btn ghost small" href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">공식 예약 (하이웨이버스닷컴)</a></div>
+      </article>
+      <article class="bus-card" data-bus="kumamoto">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🏯</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「ひのくに号」 · 니시테쓰·규슈산코버스</p>
+            <h3>구마모토 <small>熊本</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">예약 불필요</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>타는 곳</dt><dd>하카타 버스터미널 3F 38번 · 니시테쓰 텐진 고속BT 3번 · 후쿠오카 공항</dd></div>
+            <div class="bus-fact"><dt>첫차·막차</dt><dd>하카타 06:08~22:48 · 텐진 막차 22:30</dd></div>
+            <div class="bus-fact"><dt>배차</dt><dd>평일 82왕복 · 주말·공휴일 91왕복 · 5~30분 간격</dd></div>
+            <div class="bus-fact"><dt>소요 시간</dt><dd>약 2시간 10~20분 (텐진→구마모토 사쿠라마치BT) · 공항→구마모토 약 2시간</dd></div>
+            <div class="bus-fact"><dt>요금</dt><dd>편도 2,500엔 · 왕복 4,700엔</dd></div>
+            <div class="bus-fact"><dt>예약</dt><dd>좌석정원제(원칙 예약 불필요) — 光の森 계통과 구마모토 사쿠라마치 04:35발만 예약제</dd></div>
+        </dl>
+        <p class="bus-tip">💡 신칸센(미즈호·사쿠라)은 최속 33분으로 훨씬 빠르지만 요금이 버스(2,500엔)의 두 배가 넘어요. 버스는 전 노선 터치결제가 되고 니시테쓰 편은 전 좌석 콘센트가 있습니다.</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/hinokuni/" target="_blank" rel="noopener">니시테쓰 노선 안내</a><a class="btn ghost small" href="https://www.highwaybus.com/gp/index" target="_blank" rel="noopener">공식 예약 (하이웨이버스닷컴)</a></div>
+      </article>
+      <article class="bus-card" data-bus="nagasaki">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">⛪</span>
+          <div class="bus-title">
+            <p class="bus-kicker">高速バス「九州号」 · 규슈교행버스</p>
+            <h3>나가사키 <small>長崎</small></h3>
+          </div>
+          <span class="bus-tag">예약 필수</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>타는 곳</dt><dd>하카타 버스터미널 3F 37번 · 니시테쓰 텐진 고속BT 4번 · 후쿠오카 공항 국제선</dd></div>
+            <div class="bus-fact"><dt>첫차·막차</dt><dd>하카타 05:59~22:34 · 텐진 06:15~22:50</dd></div>
+            <div class="bus-fact"><dt>배차</dt><dd>월~목 37왕복 · 금·토·일·공휴일 46왕복 (약 15~30분 간격)</dd></div>
+            <div class="bus-fact"><dt>소요 시간</dt><dd>최속 2시간 7분 (텐진→나가사키역)</dd></div>
+            <div class="bus-fact"><dt>요금</dt><dd>편도 2,900엔 · 왕복 5,400엔 · WEB 4매 회수권 9,000엔(1매 2,250엔)</dd></div>
+            <div class="bus-fact"><dt>예약</dt><dd>좌석지정제 · 승차일 전월 같은 날 08:00부터 예약(주말은 만석이 잦아요)</dd></div>
+        </dl>
+        <p class="bus-tip">💡 우레시노 온천은 일부 各停便만 嬉野バスセンター에 정차해요(嬉野インター는 시내에서 차로 약 10분). 공항을 경유하는 各停便도 있으니 예약 화면에서 경유지를 확인하세요.</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://kyushugo.co.jp/timetable" target="_blank" rel="noopener">규슈호 공식 시간표</a><a class="btn ghost small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/kyushugo/" target="_blank" rel="noopener">니시테쓰 노선 안내</a></div>
+      </article>
+      <article class="bus-card" data-bus="dazaifu">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">⛩️</span>
+          <div class="bus-title">
+            <p class="bus-kicker">太宰府ライナーバス「旅人」 · 니시테쓰</p>
+            <h3>다자이후 <small>太宰府</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">예약 불필요</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>타는 곳</dt><dd>하카타 버스터미널 1F 11번(시내버스 승강장) · 후쿠오카 공항 국제선</dd></div>
+            <div class="bus-fact"><dt>첫차·막차</dt><dd>하카타 08:00~17:10 (14시 이후 출발편은 공항 미경유 직행)</dd></div>
+            <div class="bus-fact"><dt>배차</dt><dd>평일 28편 · 주말·공휴일 36~37편 (약 12~20분 간격)</dd></div>
+            <div class="bus-fact"><dt>소요 시간</dt><dd>약 33~42분 (직행편 33분)</dd></div>
+            <div class="bus-fact"><dt>요금</dt><dd>편도 800엔(IC·터치결제 780엔) · 공항 국제선→다자이후 700엔(680엔)</dd></div>
+            <div class="bus-fact"><dt>예약</dt><dd>예약 없음 (만석이면 못 탈 수 있어요)</dd></div>
+        </dl>
+        <p class="bus-tip">💡 텐진에서 출발하면 니시테쓰 전철(天神大牟田線 特急 → 二日市 환승 → 太宰府線)이 480엔·약 25~30분으로 더 저렴하고 빨라요. 하카타→텐진 지하철은 약 5분(210엔).</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/rosen/dazaihu_liner/" target="_blank" rel="noopener">니시테쓰 다자이후 라이너 안내</a><a class="btn ghost small" href="https://jik.nishitetsu.jp/" target="_blank" rel="noopener">니시테쓰 시간·운임 검색</a></div>
+      </article>
+      <article class="bus-card" data-bus="itoshima">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🌊</span>
+          <div class="bus-title">
+            <p class="bus-kicker">昭和バス「ウエストコーストライナー」</p>
+            <h3>이토시마(二見ヶ浦) <small>糸島</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">예약 불필요</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>타는 곳</dt><dd>하카타 버스터미널 3F 32번 · 텐진 3·4초메 · 中洲</dd></div>
+            <div class="bus-fact"><dt>첫차·막차</dt><dd>하카타 08:48~14:28 / 伊都営業所발 10:51~17:21(주말·공휴일 18:26)</dd></div>
+            <div class="bus-fact"><dt>배차</dt><dd>평일 12왕복 · 주말·공휴일 14왕복</dd></div>
+            <div class="bus-fact"><dt>소요 시간</dt><dd>하카타→二見ヶ浦 약 60분 · 텐진→二見ヶ浦 약 40분</dd></div>
+            <div class="bus-fact"><dt>요금</dt><dd>편도 1,400엔(二見ヶ浦까지, 2026-10-01 개정) · 今津 1,100엔~伊都営業所 1,500엔</dd></div>
+            <div class="bus-fact"><dt>예약</dt><dd>예약 없음</dd></div>
+        </dl>
+        <p class="bus-tip">💡 가는 편 막차가 하카타 14:28이라 오전~오후 일정으로 가고, 돌아올 때는 二見ヶ浦·月と太陽糸島茶房前에서 17:31(주말 17:36·18:36) 버스로 하카타까지 직행할 수 있어요. 지하철·JR 치쿠히선으로 九大学研都市역까지 간 뒤 西の浦線 버스로 갈아타는 길도 있습니다.</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.showa-bus.jp/wp-content/uploads/2026/03/0_04_westcoastliner_20260401.pdf" target="_blank" rel="noopener">쇼와버스 시간표 (PDF)</a><a class="btn ghost small" href="https://www.showa-bus.jp/" target="_blank" rel="noopener">쇼와버스 공식 홈페이지</a></div>
+      </article>
+      <article class="bus-card" data-bus="kokura">
+        <div class="bus-head">
+          <span class="bus-emoji" aria-hidden="true">🏙️</span>
+          <div class="bus-title">
+            <p class="bus-kicker">西鉄高速バス なかたに号·ひきの号·いとうづ号</p>
+            <h3>고쿠라·기타큐슈 <small>小倉</small></h3>
+          </div>
+          <span class="bus-tag bus-tag--free">예약 불필요</span>
+        </div>
+        <dl class="bus-facts">
+            <div class="bus-fact"><dt>타는 곳</dt><dd>니시테쓰 텐진 고속BT 2번 (하카타 버스터미널에는 정차하지 않아요)</dd></div>
+            <div class="bus-fact"><dt>첫차·막차</dt><dd>텐진 06시대~22:50</dd></div>
+            <div class="bus-fact"><dt>배차</dt><dd>평일 83왕복 · 주말·공휴일 80왕복 · 5~60분 간격</dd></div>
+            <div class="bus-fact"><dt>소요 시간</dt><dd>약 1시간 35분 (텐진→小倉駅前)</dd></div>
+            <div class="bus-fact"><dt>요금</dt><dd>편도 1,350엔</dd></div>
+            <div class="bus-fact"><dt>예약</dt><dd>좌석정원제 (예약 불필요)</dd></div>
+        </dl>
+        <p class="bus-tip">💡 하카타역에서 출발한다면 JR 소닉 특급(약 45분)이 편해요. 모지코·고쿠라성으로 갈 땐 고쿠라역에서 JR·노선버스로 환승합니다.</p>
+        <div class="bus-actions"><a class="btn primary small" href="https://www.nishitetsu.jp/bus/highwaybus/rosen/nakatani/" target="_blank" rel="noopener">니시테쓰 노선 안내</a></div>
+      </article>
+      </div>
+
+      <div class="bus-passes-head">
+        <p class="eyebrow">PASSES &amp; TOURS · PR</p>
+        <h3>여러 노선을 탄다면 패스가 유리해요</h3>
+      </div>
+      <div class="card-grid bus-pass-grid">
+        <article class="card deal">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">버스 패스</span>
+              <span class="dim">PR · Klook</span>
+            </div>
+            <h3>🎫 규슈 산큐패스(SUNQ Pass)</h3>
+            <p>규슈 7현+시모노세키의 고속버스·노선버스·일부 페리가 3~4일 무제한. 유후인·벳푸·구마모토·나가사키를 버스로 여러 곳 돌면 개별 티켓보다 저렴합니다.</p>
+            <ul class="ticks">
+              <li>북부규슈+시모노세키 3일: 디지털 10,000엔 / 종이 12,000엔</li>
+              <li>전규슈+시모노세키 3일 디지털 12,000엔 · 4일 15,000엔</li>
+              <li>좌석지정 고속버스(유후인·벳푸·나가사키 등)는 탑승 전 좌석 예약 별도</li>
+              <li>일본 국적 여권은 사용 불가(외국인 단기 체류자 전용)</li>
+            </ul>
+            <a class="btn primary full" href="https://affiliate.klook.com/redirect?aid=144596&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F28320-kyushu-sunq-pass%2F" target="_blank" rel="noopener sponsored nofollow">Klook에서 SUNQ 패스 보기</a>
+            <p class="fine">제휴(PR) 링크 · 공식 가격·노선은 sunqpass.jp</p>
+          </div>
+        </article>
+        <article class="card deal">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">철도 패스</span>
+              <span class="dim">PR · Klook</span>
+            </div>
+            <h3>🚄 JR 큐슈 레일패스 (북큐슈)</h3>
+            <p>하카타~유후인·벳푸·구마모토·나가사키를 기차로 돌 때. 연속 3일 15,000엔, 5일 17,000엔(성인·JR큐슈 공식). 유후인노모리 지정석도 대상이지만 좌석 예약은 따로 해야 해요.</p>
+            <ul class="ticks">
+              <li>3일 15,000엔 · 5일 17,000엔 (어린이 반값)</li>
+              <li>하카타~고쿠라 신칸센은 대상 외</li>
+              <li>일본 국적 여권은 사용 불가(외국인 단기 체류자 전용)</li>
+            </ul>
+            <a class="btn primary full" href="https://affiliate.klook.com/redirect?aid=144596&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F2371-jr-kyushu-jr-pass%2F" target="_blank" rel="noopener sponsored nofollow">Klook에서 JR 큐슈 레일패스 보기</a>
+            <p class="bus-pass-alt"><a href="https://myrealt.rip/1GbI9d2" target="_blank" rel="noopener sponsored nofollow">마이리얼트립에서 보기 →</a></p>
+            <p class="fine">제휴(PR) 링크 · 공식 가격은 jrkyushu.co.jp</p>
+          </div>
+        </article>
+        <article class="card deal">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge coral">투어</span>
+              <span class="dim">PR · Klook</span>
+            </div>
+            <h3>🚌 유후인·벳푸 일일 버스투어</h3>
+            <p>대중교통 시간표를 맞출 필요 없이 유후인 골목과 벳푸 온천을 하루에. 버스 이동과 자유시간으로 구성된 투어입니다.</p>
+            <ul class="ticks">
+              <li>유후인 산책 + 벳푸 온천을 하루에</li>
+              <li>입욕비·식사 포함 여부는 예약 화면에서 확인</li>
+              <li>예약 확정 후 모바일 바우처로 이용</li>
+            </ul>
+            <a class="btn primary full" href="https://affiliate.klook.com/redirect?aid=144596&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F118077-dazaifu-yufuin-beppu-bus-tour%2F" target="_blank" rel="noopener sponsored nofollow">Klook에서 투어 보기</a>
+            <p class="bus-pass-alt"><a href="https://myrealt.rip/1GbHnfd" target="_blank" rel="noopener sponsored nofollow">마이리얼트립에서 보기 →</a></p>
+            <p class="fine">제휴(PR) 링크 · 가격·포함 사항은 예약 화면 기준</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="fine bus-fine">※ 버스 시간·요금은 2026년 12월 기준 니시테쓰·규슈교행버스·쇼와버스·JR큐슈 공식 안내를 옮긴 것으로, 계절·요일·도로 상황에 따라 달라질 수 있습니다. 계절 운행·임시편·운임 개정이 잦으니 예약·출발 전에 각 공식 링크에서 최신 시간표를 확인하세요. 출처: nishitetsu.jp · highwaybus.com · kyushugo.co.jp · showa-bus.jp · jrkyushu.co.jp · sunqpass.jp<br>※ 패스·투어 카드의 파트너 링크는 제휴(PR) 링크이며, 예약·구매 시 후쿠냥이 수수료를 받을 수 있습니다. 이용 가격은 동일합니다.</p>
+    </div>
+  </section>
+
   <!-- Q&A -->
   <section class="section qna-section" id="qna">
     <div class="wrap">
@@ -767,6 +999,7 @@
       </div>
     </div>
     <nav class="footer-links" aria-label="바로가기">
+      <a href="#bus">근교 버스 시간표</a>
       <a href="https://cafe.naver.com/japansaga" target="_blank" rel="noopener">네이버 카페</a>
       <a href="https://www.threads.com/@samsam096" target="_blank" rel="noopener">스레드 @samsam096</a>
       <a href="mailto:samsam0963@naver.com">samsam0963@naver.com</a>
@@ -810,5 +1043,6 @@
 <script src="assets/vendor/leaflet.js?v=20261220a" defer></script>
 <script src="assets/explore.js?v=20261220a" defer></script>
 <script src="assets/pwa.js?v=20261220a" defer></script>
+<script src="assets/bus.js?v=20261220b" defer></script>
 </body>
 </html>
