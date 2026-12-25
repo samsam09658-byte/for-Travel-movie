@@ -31,4 +31,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://samsam09658-byte.github.io/for-Travel-movie/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://samsam09658-byte.github.io/for-Travel-movie/"/>
   </url>
+  <url>
+    <loc>https://samsam09658-byte.github.io/for-Travel-movie/blog/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://samsam09658-byte.github.io/for-Travel-movie/blog/fukuoka-hotel-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
