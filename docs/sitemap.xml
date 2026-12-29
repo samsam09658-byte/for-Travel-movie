@@ -33,8 +33,14 @@
   </url>
   <url>
     <loc>https://samsam09658-byte.github.io/for-Travel-movie/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://samsam09658-byte.github.io/for-Travel-movie/blog/fukuoka-area-hakata-vs-tenjin-2027.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
