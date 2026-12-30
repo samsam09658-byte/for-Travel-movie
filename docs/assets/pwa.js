@@ -122,6 +122,27 @@
   var bannerEl = null;
   var modalEl = null;
   var lastFocus = null;
+  var STANDALONE_KEY = 'pwa-standalone-open-tracked';
+
+  /* ---------- GA4 (best effort — never breaks the install flow) ---------- */
+  function track(event, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        params = params || {};
+        params.site = 'fukunyan';
+        window.gtag('event', event, params);
+      }
+    } catch (e) {}
+  }
+
+  function trackStandaloneOpen() {
+    if (!isStandalone()) return;
+    try {
+      if (sessionStorage.getItem(STANDALONE_KEY)) return;
+      sessionStorage.setItem(STANDALONE_KEY, '1');
+    } catch (e) { return; }
+    track('pwa_standalone_open');
+  }
 
   function isStandalone() {
     try {
@@ -199,7 +220,10 @@
         prompt.prompt();
         if (prompt.userChoice && typeof prompt.userChoice.then === 'function') {
           prompt.userChoice.then(function (choice) {
-            if (choice && choice.outcome === 'accepted') hideInstallUI();
+            if (choice && choice.outcome === 'accepted') {
+              track('pwa_install_prompt_accept');
+              hideInstallUI();
+            }
           }).catch(function () {});
         }
       } catch (e) {
@@ -337,6 +361,7 @@
   registerSW();
 
   function init() {
+    trackStandaloneOpen();
     var btn = buildButton();
     if (isStandalone()) { hideInstallUI(); return; }
     if (btn) btn.hidden = false;
@@ -351,6 +376,7 @@
     });
 
     window.addEventListener('appinstalled', function () {
+      track('pwa_install', { lang: document.documentElement.lang || 'ko' });
       deferredPrompt = null;
       window.__pwaInstallPrompt = null;
       try { localStorage.setItem(BANNER_KEY, BANNER_VERSION); } catch (e) {}
